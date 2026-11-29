@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fdb93b69-bb9b-49eb-b710-41c17a2565e2" name="Changes" comment="week 2 day 01">
+    <list default="true" id="6407a023-ab73-4993-ae69-0d88bcaa290b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,7 +44,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "Main__Code__Branch",
+    "git-widget-placeholder": "#10 on Constructor__Injection__week3-day2",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/Java Project/Habit_Tracker/habitflow-backend",
     "settings.editor.selected.configurable": "com.poratu.idea.plugins.tomcat.setting.TomcatServersConfigurable"
@@ -55,25 +55,10 @@
       <recent name="D:\Java Project\Habit_Tracker\Learning_Notes\Month_01\Week_01_Notes" />
     </key>
   </component>
-  <component name="RunManager">
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="Habit_Tracker" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="Habit_Tracker" />
-      <option name="filePath" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="fdb93b69-bb9b-49eb-b710-41c17a2565e2" name="Changes" comment="week 2 day 01" />
+      <changelist id="6407a023-ab73-4993-ae69-0d88bcaa290b" name="Changes" comment="" />
       <created>1794452079718</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
