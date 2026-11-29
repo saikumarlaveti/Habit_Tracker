@@ -6,6 +6,8 @@ import lombok.Data;
 import lombok.Generated;
 import lombok.NoArgsConstructor;
 
+import java.util.Optional;
+
 @Entity
 @Table(name="Habit")
 @Data
@@ -28,5 +30,6 @@ public class Habit {
         this.name = name;
         this.description = description;
     }
+
 
 }
