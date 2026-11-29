@@ -5,7 +5,6 @@ import com.habitflow.DTO.Response.HabitResponse;
 import com.habitflow.Entity.Habit;
 import com.habitflow.repository.HabitRepository;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.GetMapping;
 
 import java.util.List;
 import java.util.Optional;
@@ -18,6 +17,12 @@ public class HabitService {
 
     public HabitService(HabitRepository habitRepository) {
         this.habitRepository = habitRepository;
+    }
+
+    //It was Created for the Testing purpose
+    public String applicationStatus() {
+        System.out.println("Reached Service Class");
+        return "Welcome to the Habit Tracker Application....Running";
     }
 
     //Method - 1 : create Habit
@@ -39,27 +44,50 @@ public class HabitService {
     }
 
 
-    public List<HabitResponse> getAllHabit(){
+    public List<HabitResponse> getAllHabit() {
         List<Habit> habits = habitRepository.findAll();
 
         return habits.stream().
-                map(habit->
+                map(habit ->
                         new HabitResponse(
-                                habit.getId(),habit.getName(),habit.getDescription()))
+                                habit.getId(), habit.getName(), habit.getDescription()))
                 .collect(Collectors.toList());
     }
 
-    public Optional<HabitResponse> getHabitById(Long id){
+    public Optional<HabitResponse> getHabitById(Long id) {
         return habitRepository.findById(id)
-                .map(habit->new HabitResponse(
+                .map(habit -> new HabitResponse(
                         habit.getId(),
                         habit.getName(),
                         habit.getDescription()
                 ));
     }
-    //It was Created for the Testing purpose
-    public String getWelcomeMessage() {
-        System.out.println("Reached Service Class");
-        return "WELCOME TO THE HABIT TRACKER APP-Service Class";
+
+    //updating request
+    public Optional<HabitResponse> updateById(Long id, HabitRequest request) {
+        Optional<Habit> result = habitRepository.findById(id);
+        if (result.isPresent()) {
+            Habit habit = result.get();
+            habit.setName(request.getName());
+            habit.setDescription(request.getDescription());
+            habitRepository.save(habit);
+
+            return habitRepository.findById(id).map(h -> new HabitResponse(
+                    h.getId(),
+                    h.getName(),
+                    h.getDescription()));
+        } else {
+            return Optional.empty();
+        }
     }
+
+    public boolean deleteById(Long id) {
+        Optional<Habit> habit = habitRepository.findById(id);
+        if (habit.isPresent()) {
+            habitRepository.deleteById(id);
+            return true;
+        }
+        return false;
+
+}
 }
