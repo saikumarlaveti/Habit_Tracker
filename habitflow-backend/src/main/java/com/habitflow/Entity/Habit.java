@@ -31,5 +31,4 @@ public class Habit {
         this.description = description;
     }
 
-
 }
