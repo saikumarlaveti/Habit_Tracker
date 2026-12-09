@@ -6,10 +6,11 @@ import lombok.Data;
 import lombok.Generated;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
 import java.util.Optional;
 
 @Entity
-@Table(name="Habit")
+@Table(name="habits")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -25,10 +26,17 @@ public class Habit {
     @Column(name="description",length = 500)
     private String description;
 
+    @Column(name = "category", length = 100)
+    private String category;
 
-    public Habit(String name, String description) {
+    @ManyToOne
+    @JoinColumn(name="user_id")
+    private User user;
+
+    public Habit(String name, String description,String category) {
         this.name = name;
         this.description = description;
+        this.category = category;
     }
 
 }
