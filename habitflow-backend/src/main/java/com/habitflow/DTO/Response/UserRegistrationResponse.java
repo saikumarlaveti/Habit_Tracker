@@ -1,4 +1,4 @@
-package com.habitflow.DTO;
+package com.habitflow.DTO.Response;
 
 import lombok.Getter;
 import lombok.Setter;

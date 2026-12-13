@@ -1,9 +1,8 @@
-package com.habitflow.DTO;
+package com.habitflow.DTO.Request;
 
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import lombok.Getter;
 import lombok.Setter;
@@ -25,6 +24,6 @@ public class UserRegistrationRequest {
     @Size(min = 8,max=100,message = "password must be minimum 8 characters and maximum 100 characters" )
     private String password;
 
-    @Size(max = 100, message = "Timezone must not exceed 100 characters")
+    @Size(max = 100)
     private String timeZone;
 }

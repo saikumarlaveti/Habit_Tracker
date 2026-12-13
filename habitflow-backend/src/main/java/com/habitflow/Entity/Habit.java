@@ -3,11 +3,9 @@ package com.habitflow.Entity;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import lombok.Generated;
 import lombok.NoArgsConstructor;
 
-import java.util.List;
-import java.util.Optional;
+
 
 @Entity
 @Table(name="habits")
@@ -33,10 +31,12 @@ public class Habit {
     @JoinColumn(name="user_id")
     private User user;
 
+
     public Habit(String name, String description,String category) {
         this.name = name;
         this.description = description;
         this.category = category;
+
     }
 
 }
