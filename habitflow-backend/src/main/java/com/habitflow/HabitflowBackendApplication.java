@@ -8,6 +8,7 @@ public class HabitflowBackendApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(HabitflowBackendApplication.class, args);
+
 	}
 
 }
